@@ -2578,7 +2578,7 @@
 | style='border-style: none none none solid ;' |
 | style='border-style: none none none none  ;' |
 | style='border-style: none none none solid;' | من
-| style='border-style: none none none solid;' | لـ
+| style='border-style: none none none solid;' | ل
 | style='border-style: none none none none ;' |
 | style='border-style: none none none solid;' |
 | style='border-style: none none none solid;' |
@@ -2606,10 +2606,10 @@
 | style='border-style: none solid none solid;' |
 | style='border-style: none solid none solid;' |
 | style='border-style: none solid none solid;' |
-| style='border-style: none solid none solid;' | لـ
+| style='border-style: none solid none solid;' | ل
 | style='border-style: none solid none solid;' |
 | style='border-style: none solid none solid;' |
-| style='border-style: none solid none solid;' | لـ
+| style='border-style: none solid none solid;' | ل
 | style='border-style: none solid none solid;' |
 | style='border-style: none solid none solid;' |
 | style='border-style: none solid none solid;' |
@@ -2667,9 +2667,9 @@
 | style='border-style: none none none none ;' |
 | style='border-style: none none none none ;' |
 | style='border-style: none none none solid ;' |
-| style='border-style: none none none none ;' | لـ
+| style='border-style: none none none none ;' | ل
 | style='border-style: none none none none ;' |
-| style='border-style: none none none none ;' | لـ
+| style='border-style: none none none none ;' | ل
 | style='border-style: none none none solid ;' |
 | style='border-style: none none none none ;' |
 | style='border-style: none none none none ;' |
@@ -2698,9 +2698,9 @@
 | style='border-style: none none none none ;' |
 | style='border-style: none none none none ;' |
 | style='border-style: none none none solid ;' |
-| style='border-style: none none none none ;' | لـ
+| style='border-style: none none none none ;' | ل
 | style='border-style: none none none none ;' |
-| style='border-style: none none none none ;' | لـ
+| style='border-style: none none none none ;' | ل
 | style='border-style: none none none solid ;' |
 | style='border-style: none none none none ;' |
 | style='border-style: none none none none ;' |
@@ -2723,7 +2723,7 @@
 | colspan="2" style='border-style: none none none solid ;'|
 | colspan="2" style='border-style: none none none solid ;'|
 | colspan="2" style='border-style: none none none solid ;'|
-| colspan="2" style='border-style: none none none solid ;'| لـ
+| colspan="2" style='border-style: none none none solid ;'| ل
 | colspan="2" style='border-style: none none none solid ;'| من
 | colspan="2" style='border-style: none none none solid ;'|
 | colspan="2" style='border-style: none none none solid ;'|
@@ -2732,7 +2732,7 @@
 | colspan="2" style='border-style: none none none solid ;'|
 | colspan="2" style='border-style: none none none solid ;'|
 | colspan="2" style='border-style: none none none solid ;'| من
-| colspan="2" style='border-style: none none none solid ;'| لـ
+| colspan="2" style='border-style: none none none solid ;'| ل
 | colspan="2" style='border-style: none none none solid ;'|
 | colspan="2" style='border-style: none none none solid ;'|
 | colspan="2" style='border-style: none none none solid ;'|
@@ -2818,14 +2818,14 @@
 | colspan="2" style='border-style: none none none solid ;'|
 | colspan="2" style='border-style: none none none none ;'|
 | colspan="2" style='border-style: none none none solid ;'|
-| colspan="2" style='border-style: none none none none ;'| لـ
+| colspan="2" style='border-style: none none none none ;'| ل
 | colspan="2" style='border-style: none none none solid ;'| من
 | colspan="2" style='border-style: none none none none ;'|
 | colspan="2" style='border-style: none none none solid ;'|
 | colspan="2" style='border-style: none none none none ;'|
 | colspan="2" style='border-style: none none none solid ;'|
 | colspan="2" style='border-style: none none none none ;'| من
-| colspan="2" style='border-style: none none none solid ;'| لـ
+| colspan="2" style='border-style: none none none solid ;'| ل
 | colspan="2" style='border-style: none none none none ;'|
 | colspan="2" style='border-style: none none none solid ;'|
 | colspan="2" style='border-style: none none none none ;'|
@@ -3189,7 +3189,7 @@
 | style='border-style: none solid none solid;' |
 | style='border-style: none solid solid solid ;' |
 | style='border-style: none solid solid solid ;' |
-ولما كان كسر المنقوص أكثر من كسر المنقوص منه نقصنا من صحاح المنقوص منه واحداً فبقيت هناك خمسة وجعلنا الواحد كسوراً حصلت ثمانية زدناها على الثلاثة بـلغ أحد عشر نقصنا منه كسر المنقوص الذي هو أربعة بقي سبعة وضعناها مكان الكسر هكذا
+ولما كان كسر المنقوص أكثر من كسر المنقوص منه نقصنا من صحاح المنقوص منه واحداً فبقيت هناك خمسة وجعلنا الواحد كسوراً حصلت ثمانية زدناها على الثلاثة بلغ أحد عشر نقصنا منه كسر المنقوص الذي هو أربعة بقي سبعة وضعناها مكان الكسر هكذا
 | style='border-style: solid solid none solid;' |
 | style='border-style: none solid none solid;' |
 | style='border-style: none solid solid solid ;' |
@@ -3307,7 +3307,7 @@
 | style='border-style: none solid none solid ;' |
 | style='border-style: none none none none ;' |
 | style='border-style: none none none solid ;' |
-| style='border-style: none solid none solid ;' | لـ
+| style='border-style: none solid none solid ;' | ل
 | style='border-style: none none none none ;' |
 | style='border-style: none none none solid ;' |
 | style='border-style: none solid none solid ;' |
@@ -3332,7 +3332,7 @@
 | style='border-style: none none none solid;' |
 | style='border-style: none solid none none ;' |
 | style='border-style: none none none solid ;' |
-| style='border-style: none solid none solid ;' colspan="2" | لـــ
+| style='border-style: none solid none solid ;' colspan="2" | ل
 | style='border-style: none solid none none ;' |
 | style='border-style: none none none solid ;' |
 | style='border-style: none solid solid none ;' |
@@ -3504,25 +3504,25 @@
 | ؛ || نا || نو || ما || كط || يد
 | المخمس
 
-| ا || مجـ || يجـ || مجـ || ز || ح
+| ا || مج || يج || مج || ز || ح
 | واحد || ثلاث وأربعون || ثلاث عشرة || ثلاث وأربعون || سبع || ثمان
 
-| جـ || كو || كز || كو || يد || يو
+| ج || كو || كز || كو || يد || يو
 | المسدس
 
-| ب || له || نجـ || د || كز || مب
+| ب || له || نج || د || كز || مب
 | اثنان || خمس وثلاثون || ثلاث وخمسون || أربع || سبع وعشرون || اثنان وأربعون
 
-| هـ || يا || مو || ح || نه || كد
+| ه || يا || مو || ح || نه || كد
 | المسبع
 
-| جـ || لح || ب || هـ || يح || م
+| ج || لح || ب || ه || يح || م
 | ثلاثة || ثمان وثلاثون || اثنان || خمس || ثمان عشرة || أربعون
 
-| ز || يو || د || ي || لز || كـ
+| ز || يو || د || ي || لز || ك
 | المثمن
 
-| د || مط || مب || كـ || يه || لب
+| د || مط || مب || ك || يه || لب
 | أربعة || تسع وأربعون || اثنان وأربعون || عشرون || خمس عشرة || اثنان وثلاثون
 
 | ط || لط || كد || م || لا || د
@@ -3537,25 +3537,25 @@
 | ز || ما || لط || ط || و || له
 | سبعة || أحد وأربعون || تسع وثلاثون || تسع || ست || خمس وثلاثون
 
-| يه || كجـ || يح || يح || يجـ || ي
+| يه || كج || يح || يح || يج || ي
 
 | ذو اثني عشر ضلعًا
 | يا || يا || مو || ح || نه || كد
 | أحد عشر || أحد عشرة ||  ست وأربعون || ثمان || خمس وخمسون || أربع وعشرون
 
-| كب || كجـ || لب || يز || ن || مح
+| كب || كج || لب || يز || ن || مح
 
 | ذو خمسة عشر ضلعًا
-| يز || لح || لب || ل || كجـ || يط
+| يز || لح || لب || ل || كج || يط
 | سبعة عشر || ثمان ثلاثون || اثنان وثلاثون || ثلاثون || ثلاث وعشرون || تسع عشرة
 
-| له || يز || هـ || ؛ || مو || لح
+| له || يز || ه || ؛ || مو || لح
 
 | ذوُ سّتة عشر ضلعًا
-| كـ || و || لجـ || ما || يط || يو
+| ك || و || لج || ما || يط || يو
 | عشرون || ست || ثلاث وثلاثون || أحد وأربعون || تسع عشرة || ست عشرة
 
-| م || يجـ || ز || كب || لح || لب
+| م || يج || ز || كب || لح || لب
 كارتباط بعضها ببعض وأيضًا حولنا هذا المقادير إلى الرقوم الهندية ليس بتلك الدّقة بل أخذنا الكسور كلها من مخرج واحد وهو ألف ألف ليكون على قياس حساب المنجمين إذ يحصل للصحيح أعشار ثم للأعشار أعشار وهي الّتي سمّيناها بثاني الأعشار ثمّ لأعشاره بثالث الأعشار وهكذا إلى سادس الأعشار ووضعنا هذه المقادير أيضاً في جدول آخر بالأرقام والكتابة والتضعيف أيضاً كما وضعنا في جدول الأول والجدول هذه
 | سادسها|| خامسها || رابعها || ثالثها || ثانيها || الأعشار ||الأجزاء
 |  إذا كان ضلع واحد من ذوات الأضلاع الكثيرة ألف فيكون مربع ضلع واحد ألف ألف
