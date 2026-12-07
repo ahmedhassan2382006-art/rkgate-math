@@ -5,25 +5,16 @@
  "source": "نصوص عربية بصيغة UTF-8 من archive.org (نسخ OCR لطبعات قبل 1930 في الغالب)، ومجموعة OpenITI (مشروع KITAB)، وويكي مصدر، ومشروع Constitute للدستابات. تجميع: مكتبة أبو، دفعة 7 ديسمبر 2026.",
  "total_books": 10,
  "total_bytes": 413430,
+ "layout": "مستويين: مجلد لكل حرف لاتيني (a-z) فيه الكتب اللي اسم ملفها اللاتيني يبدأ بالحرف ده بعد شيل البادئة al-. الكتب اللي اسمها مش لاتيني تتجمع في مجلد _. اسم الملف: slug لاتيني من العنوان + رقم الكتاب الفريد (5 أرقام) يمنع أي تصادم. العنوان والمؤلف بالعربي كاملين في index.json.",
  "quality_note": "مؤشر جودة القراءة (0-1) مقتبس من فحص OCR في المصدر؛ كل الكتب التي لها مؤشر أقل من 0.5. الكتب بدون مؤشر نصوص كاملة من OpenITI أو ويكي مصدر أو نصوص رسمية.",
  "books_with_quality_index": 0,
  "books_quality_below_0_5": 0,
  "sections": [
   {
-   "name": "الرياضيات",
-   "books": 10,
-   "bytes": 413430,
+   "name": "a",
+   "books": 3,
+   "bytes": 54183,
    "files": [
-    {
-     "title": "القواعد الحسابية في تحويلات الأكياس الرومية إلى الأكياس المصرية",
-     "author": "",
-     "year": "",
-     "source": "",
-     "quality": null,
-     "chars": 7255,
-     "bytes": 13085,
-     "path": "الرياضيات/القواعد الحسابية في تحويلات الأكياس الرومية إلى الأكياس المصرية.txt"
-    },
     {
      "title": "اللمعة الماردينية في شرح الياسمينية",
      "author": "سبط المارديني",
@@ -32,7 +23,9 @@
      "quality": null,
      "chars": 20195,
      "bytes": 36683,
-     "path": "الرياضيات/اللمعة الماردينية في شرح الياسمينية - سبط المارديني (2).txt"
+     "section": "الرياضيات",
+     "collection": "wikisource-ar-law-math-diwans",
+     "path": "a/allmaa-almardynya-fy-shrh-alyasmynya-15466.txt"
     },
     {
      "title": "النخبة العزية في تهذيب الأصول الهندسية",
@@ -42,38 +35,29 @@
      "quality": null,
      "chars": 2454,
      "bytes": 4415,
-     "path": "الرياضيات/النخبة العزية في تهذيب الأصول الهندسية (2).txt"
+     "section": "الرياضيات",
+     "collection": "wikisource-ar-law-math-diwans",
+     "path": "a/alnkhba-alazya-fy-thdhyb-alaswl-alhndsya-15467.txt"
     },
     {
-     "title": "خلاصة الحساب",
-     "author": "بهاء الدين محمد بن حسين العاملي",
-     "year": "",
-     "source": "",
-     "quality": null,
-     "chars": 2376,
-     "bytes": 4263,
-     "path": "الرياضيات/خلاصة الحساب - بهاء الدين محمد بن حسين العاملي (2).txt"
-    },
-    {
-     "title": "رقائق الحقائق في حساب الدرج والدقائق",
+     "title": "القواعد الحسابية في تحويلات الأكياس الرومية إلى الأكياس المصرية",
      "author": "",
      "year": "",
      "source": "",
      "quality": null,
-     "chars": 2146,
-     "bytes": 3886,
-     "path": "الرياضيات/رقائق الحقائق في حساب الدرج والدقائق (2).txt"
-    },
-    {
-     "title": "صور الكواكب الثمانية والأربعين",
-     "author": "",
-     "year": "",
-     "source": "",
-     "quality": null,
-     "chars": 571,
-     "bytes": 1015,
-     "path": "الرياضيات/صور الكواكب الثمانية والأربعين (2).txt"
-    },
+     "chars": 7255,
+     "bytes": 13085,
+     "section": "الرياضيات",
+     "collection": "wikisource-ar-law-math-diwans",
+     "path": "a/alqwaad-alhsabya-fy-thwylat-alakyas-alrwmya-ila-alakyas-alms-15465.txt"
+    }
+   ]
+  },
+  {
+   "name": "f",
+   "books": 1,
+   "bytes": 1996,
+   "files": [
     {
      "title": "فيما يحتاج إليه الصانع من أعمال الهندسة",
      "author": "أبو الوفاء البوزجاني",
@@ -82,7 +66,28 @@
      "quality": null,
      "chars": 1099,
      "bytes": 1996,
-     "path": "الرياضيات/فيما يحتاج إليه الصانع من أعمال الهندسة - أبو الوفاء البوزجاني (2).txt"
+     "section": "الرياضيات",
+     "collection": "wikisource-ar-law-math-diwans",
+     "path": "f/fyma-yhtaj-ilyh-alsana-mn-aamal-alhndsa-15471.txt"
+    }
+   ]
+  },
+  {
+   "name": "k",
+   "books": 2,
+   "bytes": 35443,
+   "files": [
+    {
+     "title": "خلاصة الحساب",
+     "author": "بهاء الدين محمد بن حسين العاملي",
+     "year": "",
+     "source": "",
+     "quality": null,
+     "chars": 2376,
+     "bytes": 4263,
+     "section": "الرياضيات",
+     "collection": "wikisource-ar-law-math-diwans",
+     "path": "k/khlasa-alhsab-15468.txt"
     },
     {
      "title": "كتاب ميزان الحكمة",
@@ -92,7 +97,28 @@
      "quality": null,
      "chars": 18049,
      "bytes": 31180,
-     "path": "الرياضيات/كتاب ميزان الحكمة - عبد الرحمن الخازني (2).txt"
+     "section": "الرياضيات",
+     "collection": "wikisource-ar-law-math-diwans",
+     "path": "k/ktab-myzan-alhkma-15472.txt"
+    }
+   ]
+  },
+  {
+   "name": "m",
+   "books": 2,
+   "bytes": 316907,
+   "files": [
+    {
+     "title": "مفتاح الحساب",
+     "author": "غياث الدين الكاشي",
+     "year": "",
+     "source": "",
+     "quality": null,
+     "chars": 230272,
+     "bytes": 291983,
+     "section": "الرياضيات",
+     "collection": "wikisource-ar-law-math-diwans",
+     "path": "m/mftah-alhsab-15474.txt"
     },
     {
      "title": "متن إيساغوجي",
@@ -102,17 +128,47 @@
      "quality": null,
      "chars": 13540,
      "bytes": 24924,
-     "path": "الرياضيات/متن إيساغوجي (2).txt"
-    },
+     "section": "الرياضيات",
+     "collection": "wikisource-ar-law-math-diwans",
+     "path": "m/mtn-iysaghwjy-15473.txt"
+    }
+   ]
+  },
+  {
+   "name": "r",
+   "books": 1,
+   "bytes": 3886,
+   "files": [
     {
-     "title": "مفتاح الحساب",
-     "author": "غياث الدين الكاشي",
+     "title": "رقائق الحقائق في حساب الدرج والدقائق",
+     "author": "",
      "year": "",
      "source": "",
      "quality": null,
-     "chars": 230272,
-     "bytes": 291983,
-     "path": "الرياضيات/مفتاح الحساب - غياث الدين الكاشي (2).txt"
+     "chars": 2146,
+     "bytes": 3886,
+     "section": "الرياضيات",
+     "collection": "wikisource-ar-law-math-diwans",
+     "path": "r/rqaq-alhqaq-fy-hsab-aldrj-waldqaq-15469.txt"
+    }
+   ]
+  },
+  {
+   "name": "s",
+   "books": 1,
+   "bytes": 1015,
+   "files": [
+    {
+     "title": "صور الكواكب الثمانية والأربعين",
+     "author": "",
+     "year": "",
+     "source": "",
+     "quality": null,
+     "chars": 571,
+     "bytes": 1015,
+     "section": "الرياضيات",
+     "collection": "wikisource-ar-law-math-diwans",
+     "path": "s/swr-alkwakb-althmanya-walarbayn-15470.txt"
     }
    ]
   }
